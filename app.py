@@ -10,6 +10,7 @@ def main():
     manager.add_task("Read a book")
 
     print("Your tasks:")
+    print("All your tasks:")
     for t in manager.list_tasks():
         print("-", t)
 
